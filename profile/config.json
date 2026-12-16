@@ -1,0 +1,95 @@
+{
+  "username": "Lucifer7535",
+  "name": "PRANAY",
+  "role": "Developer, tech otakus save the world.",
+  "location": "Pune, India",
+  "photo": "avatar.png",
+  "photoCrop": { "left": 100, "top": 150, "size": 800 },
+  "about": [
+    { "message": "built and published HDMISwitch app on Orion Store", "date": "today" },
+    { "message": "learning devsecops and terraform concepts", "date": "this week" },
+    { "message": "built micbridge app for unlocked jio stbs to use as voice assistant for searching, opening apps without root", "date": "last week" },
+    { "message": "updated sideload-jiostb repo with steps and updated scripts for dns blocking and sideloading through package installer", "date": "Nov 2026" },
+    { "message": "started building and deploying pavatiApp", "date": "Aug 2026" },
+    { "message": "init: DevOps Engineer, Pune", "date": "2024" }
+  ],
+  "stack": [
+    { "name": "Java", "icon": "siOpenjdk" },
+    { "name": "Python", "icon": "siPython" },
+    { "name": "HTML", "icon": "siHtml5" },
+    { "name": "CSS", "icon": "siCss" },
+    { "name": "Android", "icon": "siAndroid" },
+    { "name": "MySQL", "icon": "siMysql" },
+    { "name": "Oracle SQL", "icon": "line:oracle" },
+    { "name": "MongoDB", "icon": "siMongodb" },
+    { "name": "TensorFlow", "icon": "siTensorflow" },
+    { "name": "YOLOv5", "icon": "line:yolo" },
+    { "name": "PyTorch", "icon": "siPytorch" },
+    { "name": "Keras", "icon": "siKeras" },
+    { "name": "Docker", "icon": "siDocker" },
+    { "name": "Jenkins", "icon": "siJenkins" },
+    { "name": "AWS", "icon": "line:aws" },
+    { "name": "Azure", "icon": "line:azure" },
+    { "name": "Terraform", "icon": "siTerraform" },
+    { "name": "Hadoop", "icon": "siApachehadoop" }
+  ],
+  "projects": [
+    {
+      "name": "micbridge",
+      "url": "https://github.com/Lucifer7535/micbridge",
+      "description": "Voice input for sideloaded apps on Jio set-top boxes (no root)",
+      "language": "Java",
+      "tags": ["jio-stb", "android-tv"]
+    },
+    {
+      "name": "hdmiswitch",
+      "url": "https://github.com/Lucifer7535/HDMISwitch",
+      "description": "Automatically switches your Android TV or Google TV to the HDMI input you choose — every time it turns on",
+      "language": "Kotlin",
+      "tags": ["android-tv", "google-tv"]
+    },
+    {
+      "name": "pavatiApp",
+      "url": "https://github.com/Lucifer7535/pavatiApp",
+      "description": "Full-stack donation, trust & receipt management platform — Express, React, PostgreSQL, TypeScript.",
+      "language": "TypeScript",
+      "tags": ["express", "react", "postgresql"]
+    },
+    {
+      "name": "RoadCrackDetector",
+      "url": "https://github.com/Lucifer7535/Road-Crack-Detector",
+      "description": "Deep learning road crack detection with TensorFlow, PyTorch and YOLOv5.",
+      "language": "Java",
+      "tags": ["deep-learning", "tensorflow", "yolov5"]
+    }
+  ],
+  "links": [
+    { "label": "GitHub", "url": "https://github.com/Lucifer7535", "icon": "siGithub" },
+    { "label": "Email", "url": "mailto:pawarpranay749@gmail.com", "icon": "line:mail" }
+  ],
+  "languages": {
+    "Java": "#B07219",
+    "Kotlin": "#A97BFF",
+    "TypeScript": "#3178C6",
+    "Python": "#3572A5",
+    "HTML": "#E34C26",
+    "CSS": "#563D7C",
+    "Other": "#7A5E5A"
+  },
+  "colors": {
+    "light": {
+      "card": "#FBF3EC",
+      "border": "#EAD3CC",
+      "text": "#1E0B0C",
+      "secondary": "#7A5E5A",
+      "squares": ["#F1E2DD", "#F7C6BF", "#F08A80", "#E1141A", "#9A0B10"]
+    },
+    "dark": {
+      "card": "#140A0B",
+      "border": "#2E1A1C",
+      "text": "#FBF3EC",
+      "secondary": "#A98F8B",
+      "squares": ["#24100F", "#5A0D12", "#9A1218", "#E1141A", "#FF5A5E"]
+    }
+  }
+}
