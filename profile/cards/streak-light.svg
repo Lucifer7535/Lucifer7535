@@ -457,6 +457,7 @@ text{font-family:'JBM',ui-monospace,'JetBrains Mono',monospace}
 <rect x="830.5" y="169" width="13" height="13" rx="2.8" fill="#F1E2DD" class="anim k27"/>
 <rect x="846" y="76" width="13" height="13" rx="2.8" fill="#F1E2DD" class="anim k23"/>
 <rect x="846" y="91.5" width="13" height="13" rx="2.8" fill="#F1E2DD" class="anim k24"/>
+<rect x="846" y="107" width="13" height="13" rx="2.8" fill="#F1E2DD" class="anim k25"/>
 <rect x="598" y="153.5" width="13" height="13" rx="2.8" fill="#1E0B0C" stroke="#FBF3EC" stroke-width="1.5" class="anim k28"/>
 <rect x="598" y="169" width="13" height="13" rx="2.8" fill="#1E0B0C" stroke="#FBF3EC" stroke-width="1.5" class="anim k29"/>
 <rect x="613.5" y="76" width="13" height="13" rx="2.8" fill="#1E0B0C" stroke="#FBF3EC" stroke-width="1.5" class="anim k30"/>
